@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robledoo Robotics</title>
+<meta name="claude:search" content="Landing page for a Barcelona humanoid-robotics service company offering robot help at home, care support and business integration, with the robot's AI kept on site in the EU. Visitors read the offer, objections are answered in an FAQ, and they reserve a free assessment with their name, preferred date and meeting place (home, business, office or video call). Deep corporate blue with a coral call to action and a technical robot drawing with callouts.">
+<meta name="description" content="Robledoo Robotics selects, installs and supports humanoid robots for homes, care providers and businesses in Barcelona, with a sovereign on-site AI. Reserve a free, no-obligation assessment.">
+<meta property="og:title" content="Robledoo Robotics | Humanoid robots, your data in Europe">
+<meta property="og:description" content="Hand off routine work to a humanoid robot, without sending your home or business to the cloud. Free assessment in Barcelona.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#123a8c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%23123a8c'/%3E%3Crect x='4' y='7' width='20' height='14' rx='7' fill='%23fff'/%3E%3Ccircle cx='10.5' cy='14' r='2.4' fill='%23123a8c'/%3E%3Ccircle cx='17.5' cy='14' r='2.4' fill='%23123a8c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: cobalt = trust/competence (tech norm), white = low cognitive load, coral = one isolated action colour (Von Restorff), warm sand = human/home */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1220);--ink:light-dark(#111827,#eef2fb);--mute:light-dark(#4b5563,#a9b3c7);--blue:light-dark(#123a8c,#1d47a8);--blue2:light-dark(#eef2fa,#15203a);--sand:light-dark(#f5f7fa,#111a2c);--coral:#e4572e;--line:light-dark(#e5e7eb,#243049)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(30px,4.5vw,46px)}h3{font-size:21px;line-height:1.2}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:6px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+section{padding:80px 0}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{font:800 20px Archivo,sans-serif;color:#fff;text-decoration:none;display:flex;gap:10px;align-items:center;margin-inline-end:auto}
+nav .links{display:flex;gap:22px}nav .links a{color:#fff;text-decoration:none;opacity:.9}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="3" y="5" width="22" height="18" rx="9" fill="#fff"/><circle cx="10" cy="14" r="2.6" fill="#1f4fd8"/><circle cx="18" cy="14" r="2.6" fill="#1f4fd8"/></svg>Robledoo</a>
+  <div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#privacy">Privacy</a></div>
+  <a class="btn" href="#book">Reserve</a>
+</div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding:64px 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,60px);color:#fff}
+.hero p.lead{font-size:20px;max-width:34ch;opacity:.95;margin:0 0 28px}
+
+.reassure{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:15px;opacity:.92}
+.reassure span::before{content:"✓ ";font-weight:700}
+.hero svg.art{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div class="copy">
+    <h1>Hand off the routine work. Keep full control of your data.</h1>
+    <p class="lead">Robledoo Robotics installs, trains and maintains humanoid robots for homes, care providers and businesses in Barcelona. Their AI runs on site, in the EU, so every image, voice and routine stays yours.</p>
+    <a class="btn" href="#book">Reserve my free assessment</a>
+    <div class="reassure"><span>Free and no obligation</span><span>EU data residency</span><span>Rent first, decide later</span></div>
+  </div>
+  <svg class="art" viewBox="0 0 560 440" role="img" aria-label="Technical illustration of a humanoid robot with callouts for the on-site AI unit, safety review and local support">
+    <defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern></defs>
+    <rect width="560" height="440" fill="url(#g)"/>
+    <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">
+      <rect x="236" y="52" width="76" height="62" rx="18"/>
+      <rect x="248" y="68" width="52" height="24" rx="10" fill="#0b1f4d"/>
+      <path d="M262 114v12h24v-12"/>
+      <path d="M222 126h104l10 112h-124z"/>
+      <rect x="252" y="150" width="44" height="34" rx="4" fill="#e4572e" stroke="#e4572e"/>
+      <path d="M222 132l-30 96-6 52M326 132l30 96 6 52"/>
+      <circle cx="186" cy="288" r="9"/><circle cx="362" cy="288" r="9"/>
+      <path d="M220 238h108l-4 30h-100z"/>
+      <path d="M236 268l-6 132h28l8-132M312 268l6 132h-28l-8-132"/>
+      <path d="M220 400h44M284 400h44"/>
+    </g>
+    <circle cx="263" cy="80" r="4" fill="#7fd0ff"/><circle cx="285" cy="80" r="4" fill="#7fd0ff"/>
+    <g font-family="Figtree,sans-serif" font-size="14" fill="#fff">
+      <path d="M296 167H420" stroke="#e4572e" stroke-width="1.5"/><circle cx="420" cy="167" r="4" fill="#e4572e"/>
+      <text x="430" y="162" font-weight="700">On-site AI unit</text><text x="430" y="180" opacity=".75">Data never leaves</text><text x="430" y="196" opacity=".75">your premises</text>
+      <path d="M312 82H420" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/><circle cx="420" cy="82" r="4" fill="#fff"/>
+      <text x="430" y="78" font-weight="700">Vision and voice</text><text x="430" y="96" opacity=".75">Processed locally</text>
+      <path d="M186 290H96" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/><circle cx="96" cy="290" r="4" fill="#fff"/>
+      <text x="20" y="250" font-weight="700">Safety review</text><text x="20" y="268" opacity=".75">before every</text><text x="20" y="284" opacity=".75">deployment</text>
+      <path d="M236 360H96" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/><circle cx="96" cy="360" r="4" fill="#fff"/>
+      <text x="20" y="340" font-weight="700">Lifecycle service</text><text x="20" y="358" opacity=".75">Repair, upgrade,</text><text x="20" y="374" opacity=".75">second life</text>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+.proof{background:var(--sand);padding:36px 0}
+.proof .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.proof b{display:block;font:800 30px Archivo,sans-serif;color:var(--blue)}
+.proof p{margin:4px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:760px){.proof .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="proof"><div class="wrap">
+  <div><b>Local brain</b><p>The robot learns your routines on a device in your home. Nothing is sent abroad to train someone else's model.</p></div>
+  <div><b>One partner</b><p>We choose the robot, set it up, train it, insure it, repair it and give it a second life. You deal with one team.</p></div>
+  <div><b>Barcelona HQ</b><p>A European company with technicians nearby and support in Spanish, Catalan and English.</p></div>
+</div></div>
+
+<style>
+.pain{padding:72px 0}
+.pain .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.pain ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pain li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:16px 18px;border:1px solid var(--line);border-radius:8px}
+.pain li::before{content:"";width:12px;height:12px;margin-top:7px;border-radius:2px;background:var(--coral)}
+.pain p.turn{font-size:19px;margin-top:20px}
+@media(max-width:860px){.pain .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pain"><div class="wrap">
+  <div><h2>Routine work shouldn't take all your time.</h2><p class="turn">Families, carers and teams lose hours every week to repetitive physical tasks. Hiring help is harder every year. Most robots on the market fix that by sending your private life to a foreign cloud.</p></div>
+  <ul>
+    <li><span><b>For families:</b> less time on chores, more time with the people you care about.</span></li>
+    <li><span><b>For care providers:</b> staff freed from fetching and carrying to focus on people.</span></li>
+    <li><span><b>For businesses:</b> repetitive tasks covered, without new data-protection risks.</span></li>
+    <li><span><b>For everyone:</b> one local partner who stays responsible for the robot, from installation to second life.</span></li>
+  </ul>
+</div></section>
+
+<style>
+#services h2{max-width:20ch}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.svc article{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:28px}
+.svc svg{width:56px;height:56px;margin-bottom:14px}
+.svc p{color:var(--mute);margin:0 0 14px}
+.svc ul{margin:0;padding-inline-start:18px}
+.svc a{color:var(--blue);font-weight:700}
+@media(max-width:900px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="services"><div class="wrap">
+  <h2>One partner across the full robot lifecycle.</h2>
+  <div class="svc">
+    <article>
+      <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" fill="#1f4fd8"/><path d="M14 30l14-12 14 12v12H14z" fill="#fff"/><rect x="24" y="33" width="8" height="9" fill="#ff5a3c"/></svg>
+      <h3>Home help</h3>
+      <p>Assistance with household tasks such as tidying, laundry and carrying, delivered as a managed service.</p>
+      <ul><li>Monthly rental or purchase</li><li>Set-up and training in your home</li><li>Repairs and upgrades included</li></ul>
+    </article>
+    <article>
+      <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" fill="#ff5a3c"/><path d="M28 42s-13-8-13-17a7 7 0 0 1 13-4 7 7 0 0 1 13 4c0 9-13 17-13 17z" fill="#fff"/></svg>
+      <h3>Care support</h3>
+      <p>Support for care professionals and residences: reminders, fetching and routine check-ins.</p>
+      <ul><li>Supports staff, never replaces them</li><li>Family can see what the robot did</li><li>Privacy rules you set</li></ul>
+    </article>
+    <article>
+      <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" fill="#13204a"/><rect x="14" y="20" width="28" height="22" rx="4" fill="#fff"/><rect x="22" y="14" width="12" height="8" rx="2" fill="none" stroke="#fff" stroke-width="3"/></svg>
+      <h3>Business integration</h3>
+      <p>Pilots for offices, hotels and light logistics, linked to your existing systems.</p>
+      <ul><li>Safety review before go-live</li><li>Fleet monitoring and support</li><li>Data stays on your premises</li></ul>
+    </article>
+  </div>
+</div></section>
+
+<style>
+#how{background:var(--sand)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px;counter-reset:s}
+.steps div{border-top:4px solid var(--blue);padding-top:18px}
+.steps b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:6px;background:var(--blue);color:#fff;font:800 18px Archivo,sans-serif;margin-bottom:12px}
+.steps p{color:var(--mute);margin:0}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how"><div class="wrap">
+  <h2>A clear, low-risk path to deployment.</h2>
+  <div class="steps">
+    <div><b>1</b><h3>Reserve a visit</h3><p>Leave your name, a date and where you would like to meet. We confirm within one working day.</p></div>
+    <div><b>2</b><h3>Free assessment</h3><p>A technician sees your space, listens to what you need and tells you honestly if a robot will help.</p></div>
+    <div><b>3</b><h3>Try before you commit</h3><p>Start with a rental. Keep it, change it or hand it back.</p></div>
+  </div>
+</div></section>
+
+<style>
+#privacy .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.vs{display:grid;gap:14px}
+.vs div{border-radius:8px;padding:18px 22px}
+.vs .them{background:var(--blue2);color:var(--mute)}
+.vs .us{background:var(--blue);color:#fff}
+.vs b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:4px}
+@media(max-width:860px){#privacy .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="privacy"><div class="wrap">
+  <div>
+    <h2>Sovereign by design.</h2>
+    <p>A robot operating in a home or workplace captures sensitive images, audio and behavioural data. Robledoo processes it on a dedicated AI unit at your site, inside the EU, under retention rules you define.</p>
+    <a class="btn" href="#book">Request a demonstration</a>
+  </div>
+  <div class="vs">
+    <div class="them"><b>Typical cloud-connected robot</b>Video and voice processed on remote servers, often outside the EU, under terms that can change with an update.</div>
+    <div class="us"><b>Robledoo deployment</b>Learning stays on hardware you own, in the EU. Full data deletion on request.</div>
+  </div>
+</div></section>
+
+<style>
+.promise{background:var(--sand);padding:72px 0}
+.promise .box{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;border:2px solid var(--blue);border-radius:10px;padding:32px;background:var(--bg)}
+.promise svg{width:72px;height:72px}
+.promise h2{font-size:clamp(26px,3.6vw,36px)}
+.promise ul{margin:0;padding-inline-start:20px;display:grid;gap:6px}
+@media(max-width:640px){.promise .box{grid-template-columns:minmax(0,1fr)}}
+.faq{padding:80px 0}
+.faq .list{max-width:860px;display:grid;gap:10px;margin-top:28px}
+.faq details{border:1px solid var(--line);border-radius:8px;padding:0 20px}
+.faq summary{cursor:pointer;font-weight:700;padding:18px 0;min-height:44px;list-style-position:outside}
+.faq details p{margin:0 0 18px;color:var(--mute)}
+.faq .cta{margin-top:32px}
+</style>
+<section class="promise"><div class="wrap"><div class="box">
+  <svg viewBox="0 0 72 72" aria-hidden="true"><path d="M36 6l24 9v18c0 16-10 27-24 33C22 60 12 49 12 33V15z" fill="#123a8c"/><path d="M25 36l8 8 15-16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div>
+    <h2>Our assessment promise</h2>
+    <ul>
+      <li>The assessment is free. You owe nothing and sign nothing.</li>
+      <li>If a robot won't genuinely help you, we will tell you so.</li>
+      <li>You start with a rental and can return the robot if it isn't right.</li>
+    </ul>
+  </div>
+</div></div></section>
+
+<section class="faq"><div class="wrap">
+  <h2>Questions people ask before booking</h2>
+  <div class="list">
+    <details><summary>Is a humanoid robot safe around older people and children?</summary><p>Every deployment starts with a safety review of the space and the tasks. We configure speed, reach and no-go zones for your situation, and we only take on tasks the robot can do reliably.</p></details>
+    <details><summary>Where does my data go?</summary><p>To a dedicated AI unit at your home or premises, inside the EU. You decide what is stored and for how long, and you can have everything deleted on request.</p></details>
+    <details><summary>How much does it cost?</summary><p>It depends on the tasks and the robot. After the free assessment you receive a written proposal with a monthly rental price and a purchase option, so you can compare before deciding.</p></details>
+    <details><summary>What happens if the robot breaks or needs an update?</summary><p>Maintenance, repairs and software updates are part of the service. Our team is based in Barcelona, and at the end of its life we refurbish or recycle the robot.</p></details>
+    <details><summary>Which robots do you use?</summary><p>We are independent of any single manufacturer. We select the model that fits your space and tasks, then integrate it with our on-site AI.</p></details>
+  </div>
+  <div class="cta"><a class="btn" href="#book">Reserve my free assessment</a></div>
+</div></section>
+
+<style>
+#book{background:var(--blue);color:#fff}
+#book .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+#book h2{color:#fff}
+#book .side p{opacity:.95}
+form,.done{background:var(--bg);color:var(--ink);border-radius:10px;padding:30px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select{font:16px Figtree,sans-serif;min-height:48px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.chips label{display:block;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:grid;place-items:center;text-align:center;min-height:56px;padding:8px;border-radius:6px;border:1px solid var(--line);font-weight:500;font-size:15px}
+.chips input:checked+span{border-color:var(--blue);background:var(--blue2);color:var(--blue);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid var(--coral);outline-offset:2px}
+form .btn{width:100%}
+.small{font-size:13px;color:var(--mute);margin:0}
+.msg{font-size:15px;margin:0;min-height:1em}
+.done h3{color:var(--blue)}
+@media(max-width:860px){#book .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.row,.chips{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="book"><div class="wrap">
+  <div class="side">
+    <h2>Reserve an assessment.</h2>
+    <p>We are onboarding a limited number of households, care providers and businesses in the Barcelona area, so each deployment receives dedicated engineering attention.</p>
+    <p>Reservations can be changed or cancelled at any time.</p>
+  </div>
+  <div id="bookbox">
+    <form id="f" novalidate>
+      <fieldset style="border:0;padding:0;margin:0">
+        <legend style="font-weight:700;font-size:15px;margin-bottom:6px">What would you like?</legend>
+        <div class="chips">
+          <label><input type="radio" name="svc" value="Free home assessment" checked><span>Free home assessment</span></label>
+          <label><input type="radio" name="svc" value="Robot demo visit"><span>Robot demo visit</span></label>
+          <label><input type="radio" name="svc" value="Business consultation"><span>Business consultation</span></label>
+        </div>
+      </fieldset>
+      <label>Your name<input id="name" autocomplete="name" required maxlength="80" placeholder="e.g. Laura Puig"></label>
+      <div class="row">
+        <label>Email or phone<input id="contact" autocomplete="email" required maxlength="120"></label>
+        <label>Preferred date<input id="date" type="date" required></label>
+      </div>
+      <div class="row">
+        <label>Where should we meet?<select id="where"><option>At my home</option><option>At my business or care centre</option><option>At Robledoo, Barcelona</option><option>Video call</option></select></label>
+        <label>Time of day<select id="slot"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+      </div>
+      <label id="addrwrap">Address or area<input id="addr" autocomplete="street-address" maxlength="160" placeholder="Street, number, town"></label>
+      <button class="btn" type="submit" id="go">Reserve my free assessment</button>
+      <p class="msg" id="msg" role="status"></p>
+      <p class="small">Free and no obligation. We only use your details to arrange this visit.</p>
+    </form>
+  </div>
+</div></section>
+
+<style>
+footer{background:#0b1430;color:#c9d3ea;padding:36px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer b{color:#fff;font-family:Archivo,sans-serif}
+</style>
+<footer><div class="wrap">
+  <div><b>Robledoo Robotics, S.L.U.</b><br>Barcelona, Spain</div>
+  <div>Home help · Care support · Business integration</div>
+</div></footer>
+
+<style>
+.mbar{position:fixed;inset:auto 0 0 0;z-index:6;display:none;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+.mbar .btn{width:100%}
+@media(max-width:760px){.mbar{display:block}footer{padding-bottom:96px}}
+.mbar.hide{display:none!important}
+</style>
+<div class="mbar" id="mbar"><a class="btn" href="#book">Reserve my free assessment</a></div>
+
+<script>
+/* ===== Settings for GitHub Pages =====
+   FORM_ENDPOINT: your Formspree (or similar) form URL, e.g. https://formspree.io/f/abcdwxyz
+   CONTACT_EMAIL: shown as a fallback if the form service is not set up yet */
+const FORM_ENDPOINT = "";
+const CONTACT_EMAIL = "";
+{
+const $=s=>document.querySelector(s);
+const d=new Date();const pad=n=>String(n).padStart(2,'0');
+const today=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+$('#date').min=today;
+const syncWhere=()=>{$('#addrwrap').hidden=!$('#where').value.startsWith('At my')};
+$('#where').addEventListener('change',syncWhere);syncWhere();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inClaude=typeof window.claude!=='undefined'&&window.claude&&typeof window.claude.use==='function';
+let db=null,uid=null;
+const ready=inClaude?(async()=>{try{db=await claude.use('db');const u=await claude.use('user');if(u)uid=await u.id();}catch(e){db=null}})():Promise.resolve();
+
+const book=$('#book'),bar=$('#mbar');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es)bar.classList.toggle('hide',e.isIntersecting)});io.observe(book)}
+
+function showDone(r){
+  $('#bookbox').innerHTML='<div class="done"><h3>Thank you, '+esc(r.name)+'.</h3><p>Your <b>'+esc(r.service)+'</b> request for <b>'+esc(r.date)+'</b> ('+esc(r.slot.toLowerCase())+'), '+esc(r.where.charAt(0).toLowerCase()+r.where.slice(1))+(r.address?' ('+esc(r.address)+')':'')+', has been received. We will confirm with you at '+esc(r.contact)+' within one working day.</p></div>';
+}
+
+async function save(r){
+  await ready;
+  if(db&&uid){await db.doc('reservations/'+uid).set(r);return true}
+  if(FORM_ENDPOINT){
+    const res=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(r)});
+    if(!res.ok)throw new Error('send failed');return true;
+  }
+  return false;
+}
+
+$('#f').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const name=$('#name').value.trim(),contact=$('#contact').value.trim(),date=$('#date').value,slot=$('#slot').value;
+  const service=document.querySelector('input[name=svc]:checked').value;
+  const where=$('#where').value,onsite=where.startsWith('At my'),addr=onsite?$('#addr').value.trim():'';
+  const msg=$('#msg');msg.style.color='var(--coral)';
+  if(name.length<2){msg.textContent='Please add your name.';$('#name').focus();return}
+  if(contact.length<5){msg.textContent='Please add an email or phone so we can confirm.';$('#contact').focus();return}
+  if(!date||date<today){msg.textContent='Please choose a date from today onwards.';$('#date').focus();return}
+  if(onsite&&addr.length<4){msg.textContent='Please add the address or area where we should meet.';$('#addr').focus();return}
+  const btn=$('#go'),label=btn.textContent;btn.disabled=true;btn.textContent='Sending…';msg.textContent='';
+  const t=setTimeout(()=>{msg.textContent='This is taking longer than usual. Please wait a moment.'},10000);
+  const r={name,contact,date,slot,service,where,address:addr,created:new Date().toISOString()};
+  try{
+    const ok=await save(r);clearTimeout(t);
+    if(ok){showDone(r);return}
+    btn.disabled=false;btn.textContent=label;
+    msg.textContent=CONTACT_EMAIL?('Online booking is not active yet. Please email '+CONTACT_EMAIL+' with your name and preferred date.'):'Online booking is not active yet. Please try again soon.';
+  }catch(err){clearTimeout(t);btn.disabled=false;btn.textContent=label;msg.textContent='We could not send your reservation. Please try again.'}
+});
+}
+</script>
+</body>
+</html>
